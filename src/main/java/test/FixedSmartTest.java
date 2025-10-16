@@ -21,8 +21,6 @@ import java.util.concurrent.TimeUnit;
  */
 
 public class FixedSmartTest {
-    private static final String apiKey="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";
-    private static final String model="gpt-3.5-turbo";
     static WebDriver driver;
     public static void main(String[] args) throws IOException, InterruptedException {
         testWithFixedLocatorParser();
