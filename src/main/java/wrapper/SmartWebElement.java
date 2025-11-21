@@ -14,9 +14,8 @@ import prompts.SmartElementLocator;
 import java.io.IOException;
 
 public class SmartWebElement {
-
-    private static final String apiKey="YOUR_API_KEY";
-    private static final String model="gpt-3.5-turbo";
+    private static final String apiKey=System.getProperty("api");
+    private static final String model="gpt-4o";//gpt-3.5-turbo
     AITestEnhancer aiEnhancer = new AITestEnhancer(apiKey, model);
 
 

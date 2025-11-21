@@ -71,8 +71,8 @@ public class AITestEnhancer {
         Map<String, Object> requestBody = new HashMap<>();
         requestBody.put("model", this.model);
         requestBody.put("messages", messages);
-        requestBody.put("max_tokens", 150);
-        requestBody.put("temperature", 0.1);
+        requestBody.put("max_completion_tokens", 150);//max_tokens
+        //requestBody.put("temperature", 0.1); only work with gpt 3
 
         // Convert to JSON string
         String jsonBody = objectMapper.writeValueAsString(requestBody);

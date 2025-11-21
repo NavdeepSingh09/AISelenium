@@ -14,6 +14,8 @@ import java.io.InputStream;
 import java.util.Properties;
 import java.util.concurrent.TimeUnit;
 
+import static pages.Login.completeLogin;
+
 /**
  * @author: Navdeep
  * Date: 2025-10-11
@@ -30,10 +32,10 @@ public class FixedSmartTest {
     public static void testWithFixedLocatorParser() throws IOException {
         System.setProperty("webdriver.chrome.driver", chromePath());
         driver = new ChromeDriver();
-        WebDriver driver = new ChromeDriver();
+        //WebDriver driver = new ChromeDriver();
         driver.manage().timeouts().implicitlyWait(5000, TimeUnit.MILLISECONDS);
         driver.get("https://www.saucedemo.com/");
-        Login.clickLogin(driver);
+        completeLogin(driver);
         driver.quit();
     }
     public static String chromePath() throws IOException {
