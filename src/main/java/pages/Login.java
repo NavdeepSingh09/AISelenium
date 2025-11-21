@@ -20,4 +20,20 @@ public class Login {
         loginButton.click();
     }
 
+    public static void sendText_userName(WebDriver driver, String userName) throws IOException {
+        WebElement loginButton = smartWebElement.smartWebElement(driver, By.xpath("username"), "Username field");
+        loginButton.sendKeys(userName);
+    }
+
+    public static void sendText_password(WebDriver driver, String password) throws IOException {
+        WebElement loginButton = smartWebElement.smartWebElement(driver, By.xpath("username"), "Password field");
+        loginButton.sendKeys(password);
+    }
+
+    public static void completeLogin(WebDriver driver) throws IOException {
+        sendText_userName(driver, "standard_user");
+        sendText_password(driver, "secret_sauce");
+        clickLogin(driver);
+    }
+
 }

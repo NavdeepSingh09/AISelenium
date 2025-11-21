@@ -69,6 +69,7 @@ public class SmartElementLocator {
 
     public WebElement findElementSmart(String description) throws IOException {
         By locator = generateSmartLocator(description);
+        System.out.println("Refined locator: "+ locator.toString());
         return driver.findElement(locator);
     }
 
